@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Insight | Decision Tree Visualization</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Model Insights</h1>
+            <p class="subtitle">Visualizing the logic behind Innovation Scoring Algorithms</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <!-- Card 1: Idea Scorer -->
+            <div class="card">
+                <h2>💡 Innovation Idea Scorer</h2>
+                <p>This model analyzes text-based innovation prompts to calculate potential scores based on linguistic patterns and keywords.</p>
+                <div class="tree-viewer" onclick="openModal('idea_tree.png')">
+                    <img src="idea_tree.png" alt="Idea Tree">
+                </div>
+                <div class="card-footer">
+                    <span>Depth: 3 (Partial)</span>
+                    <a href="idea_tree.png" download class="btn">Download SVG</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Folder Scorer -->
+            <div class="card">
+                <h2>📁 Project Folder Scorer</h2>
+                <p>This model evaluates project structure, file counts, and directory depth to determine the technical maturity of an innovation project.</p>
+                <div class="tree-viewer" onclick="openModal('folder_tree.png')">
+                    <img src="folder_tree.png" alt="Folder Tree">
+                </div>
+                <div class="card-footer">
+                    <span>Depth: 3 (Partial)</span>
+                    <a href="folder_tree.png" download class="btn">Download PNG</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal" onclick="closeModal()">
+        <span class="close-modal">&times;</span>
+        <img id="modalImg" src="" alt="Full View">
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modal').style.display = 'flex';
+            document.getElementById('modalImg').src = src;
+        }
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

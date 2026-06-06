@@ -1,0 +1,2001 @@
+num_words,idea_domain,kw_count,innovation_score
+484,Web Dev,20,81
+303,Cloud Computing,17,91
+79,Cybersecurity,20,69
+327,IoT,15,100
+460,AI/ML,19,100
+150,Cloud Computing,6,59
+387,Web Dev,4,70
+498,Web Dev,23,90
+123,Cloud Computing,5,53
+83,Mobile App,22,87
+456,AI/ML,11,99
+135,Web Dev,21,71
+106,Cloud Computing,4,48
+115,Other,4,53
+415,AI/ML,19,100
+361,Cloud Computing,8,69
+332,AI/ML,9,90
+309,Mobile App,25,89
+236,Other,13,67
+304,Cybersecurity,21,98
+95,Cloud Computing,11,69
+137,Data Science,1,49
+172,AI/ML,8,81
+29,Other,10,62
+37,Cloud Computing,19,64
+427,Data Science,20,81
+192,Mobile App,19,82
+340,Cybersecurity,16,89
+323,Cybersecurity,21,90
+418,Cybersecurity,2,66
+101,Web Dev,2,52
+338,Cloud Computing,22,83
+81,AI/ML,21,85
+148,IoT,25,95
+217,Other,18,81
+174,AI/ML,9,71
+219,Blockchain,22,97
+469,Other,0,62
+328,AI/ML,4,90
+22,Web Dev,9,60
+424,Other,23,97
+375,Web Dev,21,94
+154,Web Dev,23,90
+151,Mobile App,8,60
+172,Mobile App,7,68
+34,Mobile App,14,57
+54,Mobile App,17,69
+223,Blockchain,11,86
+499,IoT,11,95
+174,Data Science,1,62
+123,Data Science,22,76
+34,Cloud Computing,2,38
+488,Blockchain,5,75
+94,Blockchain,18,94
+350,Blockchain,21,100
+279,IoT,19,99
+133,AI/ML,4,78
+21,Cybersecurity,18,78
+404,AI/ML,23,100
+130,Other,10,69
+470,Mobile App,0,51
+142,Mobile App,22,90
+210,AI/ML,5,72
+399,Mobile App,0,51
+252,Data Science,5,60
+30,Blockchain,4,67
+461,IoT,12,96
+52,Mobile App,17,65
+388,Cloud Computing,12,85
+329,AI/ML,17,92
+284,AI/ML,4,72
+217,Cybersecurity,16,88
+208,Blockchain,2,73
+199,Blockchain,7,70
+198,Web Dev,7,53
+68,Mobile App,1,42
+457,Web Dev,19,89
+374,Data Science,15,91
+240,Data Science,10,71
+199,IoT,4,67
+282,IoT,12,85
+168,Other,17,82
+485,Mobile App,5,62
+257,Cloud Computing,6,64
+324,Blockchain,13,89
+184,Other,23,91
+18,Web Dev,1,35
+497,Cybersecurity,10,79
+462,Mobile App,17,92
+303,Data Science,21,89
+308,Cloud Computing,4,68
+63,Cloud Computing,24,74
+385,Blockchain,9,85
+42,Data Science,24,87
+434,Data Science,13,85
+177,Cloud Computing,1,52
+309,Other,3,70
+370,Blockchain,25,100
+282,Mobile App,2,71
+230,AI/ML,9,84
+48,Cloud Computing,24,74
+465,Web Dev,2,71
+370,IoT,21,100
+218,Cloud Computing,2,62
+121,AI/ML,2,66
+124,Data Science,15,60
+314,Web Dev,14,83
+20,Cloud Computing,15,67
+475,AI/ML,22,100
+42,Web Dev,22,81
+57,Cybersecurity,13,60
+86,Data Science,16,64
+136,Data Science,8,67
+191,Cybersecurity,23,90
+25,Blockchain,19,74
+405,Mobile App,5,69
+319,Cybersecurity,13,89
+130,AI/ML,15,82
+273,Web Dev,17,82
+176,Cloud Computing,8,55
+36,Data Science,9,61
+33,IoT,2,69
+262,Cloud Computing,8,68
+148,Web Dev,8,71
+149,Mobile App,25,78
+291,Web Dev,13,84
+325,Web Dev,11,73
+343,Cybersecurity,1,53
+110,Web Dev,0,40
+317,Cloud Computing,19,93
+188,Web Dev,10,67
+132,Mobile App,2,59
+215,Data Science,22,88
+413,Cybersecurity,14,79
+107,Blockchain,8,83
+278,Cybersecurity,23,82
+165,Blockchain,2,59
+27,Cybersecurity,25,69
+122,IoT,8,80
+217,Cybersecurity,19,83
+314,Cybersecurity,6,59
+476,Data Science,16,82
+407,Other,19,80
+35,Cloud Computing,24,72
+396,Data Science,1,66
+394,Mobile App,13,75
+346,IoT,21,100
+121,Other,5,53
+162,Data Science,3,54
+403,Cloud Computing,22,96
+387,Cybersecurity,11,80
+264,Web Dev,20,86
+225,Cloud Computing,3,49
+32,Web Dev,16,63
+284,Blockchain,20,100
+124,Web Dev,23,72
+117,IoT,17,89
+427,Cybersecurity,8,82
+243,IoT,8,91
+157,Cybersecurity,5,51
+240,Blockchain,7,77
+116,Data Science,16,62
+32,Mobile App,4,52
+409,IoT,11,94
+382,AI/ML,17,91
+306,AI/ML,20,100
+450,Cloud Computing,25,100
+390,Mobile App,20,94
+454,Cloud Computing,7,79
+303,Web Dev,2,60
+448,AI/ML,10,81
+268,Web Dev,24,89
+232,Other,9,78
+484,Cybersecurity,23,100
+395,Data Science,1,62
+128,IoT,0,65
+268,AI/ML,9,85
+198,Mobile App,23,89
+111,Web Dev,8,57
+23,AI/ML,13,72
+355,Blockchain,6,91
+390,Cloud Computing,10,71
+352,AI/ML,9,95
+477,Data Science,7,61
+232,IoT,21,100
+166,IoT,13,85
+370,Data Science,14,79
+215,Web Dev,17,71
+282,Blockchain,8,83
+33,AI/ML,15,84
+308,Other,25,98
+153,Cloud Computing,14,62
+441,Cybersecurity,13,81
+420,Cybersecurity,7,71
+486,AI/ML,1,84
+490,AI/ML,21,100
+369,Mobile App,19,86
+487,Cloud Computing,14,86
+463,AI/ML,6,90
+178,Data Science,8,62
+484,Blockchain,16,96
+368,AI/ML,21,100
+80,Cloud Computing,10,55
+225,Other,12,82
+108,AI/ML,21,94
+227,AI/ML,22,95
+389,IoT,24,100
+73,Mobile App,9,48
+424,Web Dev,22,86
+381,Blockchain,3,70
+58,IoT,15,81
+358,Web Dev,25,100
+492,Blockchain,21,100
+186,Cloud Computing,8,64
+163,AI/ML,5,74
+322,Other,7,75
+319,IoT,11,86
+51,IoT,25,100
+415,Cloud Computing,16,90
+475,Data Science,11,86
+480,IoT,16,100
+229,Other,13,84
+169,Data Science,15,66
+243,Data Science,14,70
+436,Cybersecurity,11,80
+83,Data Science,23,83
+124,Cybersecurity,4,49
+329,Cloud Computing,0,65
+443,Data Science,14,75
+367,Data Science,6,69
+487,Blockchain,24,100
+251,Blockchain,15,86
+281,Mobile App,6,60
+117,Blockchain,6,81
+349,Cloud Computing,14,88
+394,Mobile App,15,77
+104,Other,7,63
+119,Data Science,9,70
+135,IoT,10,88
+391,Mobile App,16,87
+187,Blockchain,12,82
+238,Web Dev,4,58
+498,IoT,3,74
+371,Cybersecurity,1,63
+399,IoT,8,90
+229,Blockchain,16,84
+258,Other,7,58
+342,Cybersecurity,1,54
+316,Web Dev,20,100
+26,Other,16,66
+95,Mobile App,20,77
+299,IoT,7,88
+418,Cloud Computing,19,85
+54,Cloud Computing,4,47
+253,Blockchain,10,86
+337,AI/ML,20,100
+304,Mobile App,21,98
+262,Web Dev,5,67
+22,IoT,22,96
+135,Blockchain,18,84
+106,Data Science,11,63
+296,Cloud Computing,21,96
+404,Data Science,19,95
+500,Mobile App,5,61
+496,Cybersecurity,24,94
+299,Blockchain,15,87
+284,Blockchain,20,97
+164,Data Science,6,65
+264,Data Science,10,76
+432,Blockchain,20,100
+375,Cloud Computing,10,75
+311,Other,0,69
+65,Other,4,50
+440,Cloud Computing,1,53
+181,Cloud Computing,20,86
+152,Cloud Computing,5,51
+177,Web Dev,2,51
+282,Blockchain,4,86
+21,IoT,3,53
+17,Blockchain,0,48
+39,Data Science,13,64
+184,IoT,16,92
+271,Cloud Computing,3,65
+118,Web Dev,11,64
+348,AI/ML,19,100
+424,Mobile App,18,82
+376,Web Dev,21,82
+348,Data Science,8,67
+194,Cybersecurity,23,81
+449,Mobile App,13,75
+313,Mobile App,24,88
+153,Cloud Computing,19,86
+413,Mobile App,25,89
+203,Web Dev,6,58
+162,AI/ML,19,89
+333,Cybersecurity,24,92
+377,Mobile App,11,82
+393,Data Science,8,73
+303,Mobile App,22,84
+108,Cloud Computing,8,49
+372,Data Science,13,70
+256,Data Science,1,64
+375,Web Dev,23,92
+188,Cybersecurity,22,89
+29,Other,19,70
+139,Cybersecurity,2,53
+102,Web Dev,14,73
+278,Other,8,76
+147,Other,15,69
+87,Other,19,71
+276,Data Science,20,97
+116,Other,18,74
+103,AI/ML,19,92
+159,Data Science,12,64
+373,Other,14,87
+145,IoT,15,91
+321,Cloud Computing,9,81
+368,Cybersecurity,21,82
+272,Blockchain,13,88
+405,Mobile App,11,80
+411,Mobile App,19,95
+216,Mobile App,20,80
+289,Mobile App,15,91
+289,Cybersecurity,15,73
+232,Cloud Computing,17,70
+142,Mobile App,12,77
+413,Cybersecurity,1,68
+432,Other,22,97
+86,Cloud Computing,4,48
+60,Mobile App,24,86
+241,AI/ML,17,93
+435,Cloud Computing,22,93
+224,IoT,0,69
+415,Cloud Computing,11,85
+66,IoT,24,91
+302,Other,16,78
+36,Blockchain,19,84
+223,Blockchain,19,87
+190,Mobile App,5,61
+238,Data Science,16,81
+270,Cybersecurity,2,63
+449,Cloud Computing,0,67
+83,Blockchain,21,82
+450,Mobile App,9,83
+196,Other,19,91
+193,Data Science,14,65
+88,Blockchain,0,62
+166,AI/ML,19,100
+123,Data Science,7,58
+19,AI/ML,0,49
+440,Mobile App,22,100
+156,Other,25,95
+87,Mobile App,15,67
+34,Other,11,53
+490,AI/ML,8,87
+260,Blockchain,9,87
+221,Cybersecurity,1,52
+92,IoT,20,100
+205,Cybersecurity,25,92
+293,Other,3,58
+462,Other,25,88
+29,Other,11,60
+430,Mobile App,3,65
+80,Blockchain,19,91
+294,IoT,17,91
+435,Cybersecurity,17,93
+362,AI/ML,8,88
+231,Web Dev,3,63
+202,Blockchain,21,96
+34,IoT,4,56
+495,Mobile App,23,96
+237,Cybersecurity,19,79
+363,Mobile App,10,82
+101,AI/ML,0,54
+463,Cloud Computing,5,71
+391,Blockchain,23,100
+194,Other,10,74
+370,Blockchain,9,86
+384,AI/ML,20,100
+18,Cybersecurity,0,32
+163,Data Science,9,54
+179,Cybersecurity,8,70
+234,Cybersecurity,5,69
+218,Cloud Computing,7,68
+77,Blockchain,24,88
+463,Other,17,91
+151,Mobile App,4,48
+193,Cybersecurity,2,62
+498,Blockchain,8,91
+234,Cloud Computing,17,83
+412,Data Science,19,86
+386,Cloud Computing,8,75
+439,IoT,11,90
+468,Cloud Computing,12,82
+444,Web Dev,17,78
+405,AI/ML,24,100
+122,Web Dev,11,72
+399,AI/ML,8,94
+495,Web Dev,10,66
+70,Mobile App,25,89
+131,Cloud Computing,6,60
+476,Blockchain,6,93
+253,Data Science,10,61
+195,Other,20,79
+485,Blockchain,0,71
+254,IoT,12,90
+294,Blockchain,18,100
+63,Cloud Computing,18,70
+51,AI/ML,24,93
+230,Data Science,19,76
+128,Data Science,22,83
+464,Cloud Computing,15,86
+402,AI/ML,20,100
+154,Cloud Computing,23,88
+121,IoT,5,69
+426,Mobile App,10,66
+127,Blockchain,1,57
+95,Cybersecurity,24,72
+46,Web Dev,20,78
+126,Cloud Computing,5,57
+471,Web Dev,22,99
+300,Cybersecurity,19,86
+305,Cloud Computing,11,79
+178,Mobile App,11,63
+490,Other,6,59
+425,Cloud Computing,21,82
+52,Data Science,16,77
+369,Web Dev,10,79
+366,Data Science,24,94
+127,Data Science,10,54
+446,Cybersecurity,6,61
+46,Blockchain,20,94
+341,Blockchain,12,89
+337,Other,19,93
+163,AI/ML,5,62
+19,Cybersecurity,8,63
+284,Other,6,63
+96,Data Science,5,60
+73,Cybersecurity,8,61
+56,Web Dev,23,82
+77,Blockchain,15,83
+423,Other,25,91
+390,IoT,23,100
+246,Other,13,66
+280,Other,23,100
+140,Cloud Computing,0,39
+473,Cybersecurity,23,87
+84,Web Dev,10,69
+90,Other,7,55
+107,Cybersecurity,16,78
+95,AI/ML,19,97
+193,Other,3,50
+284,Blockchain,19,94
+228,Mobile App,8,60
+265,Mobile App,14,69
+162,AI/ML,2,69
+498,Mobile App,0,68
+366,Cloud Computing,21,100
+254,Other,21,90
+456,AI/ML,6,74
+151,Data Science,19,72
+107,Web Dev,6,51
+334,IoT,22,100
+439,Data Science,10,65
+77,Cybersecurity,22,75
+187,Data Science,2,58
+108,Other,9,63
+317,AI/ML,12,92
+352,Cybersecurity,4,67
+42,Data Science,25,84
+426,Mobile App,2,57
+490,Mobile App,13,70
+60,IoT,16,91
+463,AI/ML,5,74
+451,Cloud Computing,9,71
+344,Cybersecurity,10,73
+290,Mobile App,11,78
+413,Cybersecurity,6,69
+88,Mobile App,6,47
+379,Mobile App,1,64
+444,Mobile App,2,67
+411,Web Dev,12,88
+102,AI/ML,5,71
+152,Blockchain,12,75
+142,Web Dev,14,75
+133,IoT,3,76
+479,Cybersecurity,5,76
+101,Mobile App,22,79
+223,Mobile App,4,70
+22,Blockchain,5,71
+412,IoT,6,93
+91,IoT,18,98
+463,Cloud Computing,16,83
+32,Mobile App,15,73
+310,Blockchain,2,79
+135,Blockchain,7,72
+180,Data Science,21,89
+484,AI/ML,21,96
+329,Web Dev,2,62
+239,Mobile App,21,81
+170,IoT,9,74
+235,Cloud Computing,16,86
+299,Cybersecurity,0,61
+496,Other,7,69
+145,Cloud Computing,11,73
+154,Web Dev,3,51
+89,Data Science,11,59
+110,Cloud Computing,6,61
+291,Other,0,69
+266,Other,19,86
+332,Other,14,79
+447,Web Dev,24,99
+35,Web Dev,2,55
+463,AI/ML,9,93
+269,IoT,4,85
+265,IoT,12,93
+234,Mobile App,5,55
+441,Web Dev,24,92
+261,Data Science,2,56
+328,Mobile App,21,99
+22,Cybersecurity,8,54
+418,Other,16,83
+52,Web Dev,2,41
+419,Mobile App,10,77
+142,Web Dev,5,64
+334,Data Science,14,86
+299,Web Dev,8,70
+105,Web Dev,10,52
+454,Mobile App,3,56
+241,Blockchain,15,83
+410,AI/ML,15,100
+50,Blockchain,21,88
+408,Blockchain,20,98
+45,IoT,1,56
+58,Data Science,0,53
+276,Web Dev,6,69
+296,Mobile App,16,87
+104,Web Dev,6,53
+497,IoT,13,89
+476,Blockchain,24,100
+181,AI/ML,3,70
+353,Blockchain,17,98
+100,Data Science,22,73
+430,Blockchain,2,85
+124,AI/ML,6,79
+280,Cybersecurity,21,87
+409,Mobile App,3,74
+28,Blockchain,1,48
+75,Other,11,62
+211,Web Dev,22,88
+108,Cybersecurity,3,44
+496,Cloud Computing,17,88
+268,Web Dev,12,75
+492,Cybersecurity,4,63
+203,Web Dev,22,87
+474,Other,20,96
+252,Mobile App,0,63
+120,AI/ML,3,68
+328,Data Science,5,68
+50,Cybersecurity,7,44
+75,Mobile App,25,89
+205,AI/ML,2,71
+278,Blockchain,18,98
+242,IoT,10,91
+196,Cloud Computing,2,56
+160,Web Dev,15,67
+192,IoT,20,100
+478,AI/ML,22,100
+218,IoT,3,75
+479,Mobile App,8,73
+194,Cloud Computing,1,57
+98,Web Dev,6,47
+450,IoT,15,95
+288,Data Science,11,79
+382,AI/ML,6,78
+427,IoT,14,100
+176,AI/ML,10,79
+297,Web Dev,11,76
+16,Mobile App,16,57
+26,Blockchain,9,73
+494,Cloud Computing,15,89
+144,Cloud Computing,5,59
+324,Blockchain,15,91
+129,Cloud Computing,1,51
+491,Web Dev,20,82
+90,Cloud Computing,23,86
+280,Cybersecurity,4,66
+156,Data Science,6,60
+421,Mobile App,1,59
+101,Cloud Computing,1,49
+136,Data Science,21,81
+180,Mobile App,10,60
+383,Web Dev,17,88
+308,Cloud Computing,13,78
+142,Other,14,70
+83,Blockchain,23,90
+127,Data Science,8,66
+112,Other,9,51
+489,Data Science,5,73
+161,IoT,3,67
+395,Data Science,12,80
+367,Mobile App,3,62
+12,IoT,4,63
+417,IoT,4,78
+235,IoT,21,94
+294,Web Dev,10,70
+118,Cloud Computing,4,49
+366,Data Science,1,63
+428,IoT,15,96
+166,Mobile App,22,83
+338,Mobile App,17,80
+258,Cybersecurity,20,94
+282,Web Dev,16,85
+460,IoT,17,100
+341,Other,20,82
+89,Cybersecurity,17,61
+438,Data Science,12,81
+495,Cybersecurity,7,65
+321,Blockchain,5,83
+343,Other,15,91
+44,Data Science,0,40
+257,Web Dev,13,76
+208,Cybersecurity,13,71
+120,Blockchain,4,76
+62,Blockchain,9,75
+168,Other,5,56
+362,Cybersecurity,23,100
+19,Data Science,22,79
+222,Blockchain,4,85
+92,Blockchain,11,85
+127,Web Dev,24,89
+150,Web Dev,24,89
+95,Mobile App,23,76
+391,Cybersecurity,13,87
+39,Cybersecurity,6,59
+121,Data Science,12,75
+368,Web Dev,9,83
+316,Mobile App,9,81
+256,Data Science,21,80
+52,IoT,20,88
+183,Cybersecurity,10,74
+144,Mobile App,13,62
+374,Data Science,14,82
+118,Mobile App,10,55
+33,IoT,13,85
+420,Cloud Computing,22,85
+213,Mobile App,13,67
+129,Mobile App,9,55
+291,Blockchain,19,100
+427,Cloud Computing,1,69
+440,IoT,23,100
+133,IoT,11,73
+474,IoT,9,88
+23,IoT,16,81
+351,Cloud Computing,21,100
+147,Cloud Computing,4,48
+290,Other,18,83
+348,Other,11,85
+121,Blockchain,6,65
+414,Cybersecurity,17,76
+392,Web Dev,23,92
+193,Blockchain,18,95
+35,Blockchain,9,79
+210,Mobile App,11,76
+280,Blockchain,20,97
+317,Blockchain,8,85
+251,Cybersecurity,15,73
+488,Blockchain,20,100
+358,Cloud Computing,23,94
+347,Data Science,9,82
+447,Other,0,62
+451,Cybersecurity,24,94
+249,AI/ML,0,66
+105,Web Dev,2,53
+40,Other,25,75
+204,Cybersecurity,8,73
+145,Cybersecurity,13,67
+272,Web Dev,22,93
+70,Web Dev,18,63
+58,Cybersecurity,12,61
+286,Web Dev,16,93
+478,Blockchain,16,100
+257,Cloud Computing,10,74
+379,Mobile App,20,85
+83,Data Science,6,60
+475,Cloud Computing,19,83
+55,Data Science,11,59
+454,Cybersecurity,4,57
+182,Data Science,1,60
+369,AI/ML,12,100
+56,Cloud Computing,21,84
+50,Mobile App,25,70
+195,Mobile App,25,97
+325,Other,10,69
+132,Other,24,93
+297,Cybersecurity,16,74
+211,Data Science,6,57
+488,AI/ML,24,100
+184,Data Science,4,55
+337,Mobile App,3,69
+228,Web Dev,1,66
+362,Data Science,1,53
+296,Other,19,95
+244,AI/ML,21,100
+112,Cloud Computing,11,73
+143,Web Dev,23,80
+98,Cybersecurity,24,84
+321,Data Science,12,80
+194,Blockchain,12,76
+177,Web Dev,11,74
+122,Mobile App,18,85
+127,Cloud Computing,10,67
+383,Other,17,88
+100,IoT,12,82
+433,Web Dev,5,62
+396,Mobile App,1,58
+408,Other,7,61
+256,IoT,8,92
+360,Mobile App,23,95
+157,Other,23,74
+406,Cybersecurity,16,84
+164,Blockchain,19,85
+52,Web Dev,5,42
+20,Cloud Computing,19,72
+214,Blockchain,13,81
+12,AI/ML,7,60
+158,Data Science,13,70
+161,AI/ML,4,64
+190,Data Science,18,79
+241,Mobile App,11,81
+206,Mobile App,6,57
+37,Web Dev,11,63
+367,Web Dev,25,100
+330,Blockchain,1,80
+480,AI/ML,16,90
+310,Cloud Computing,18,88
+329,Other,25,100
+237,Cloud Computing,8,58
+138,Web Dev,1,51
+364,AI/ML,22,100
+335,Mobile App,13,75
+402,Web Dev,10,81
+34,Data Science,13,71
+261,Cloud Computing,8,65
+335,Cybersecurity,4,65
+449,Cloud Computing,7,66
+382,Cybersecurity,25,98
+256,IoT,17,88
+170,Other,2,63
+185,Cybersecurity,1,51
+17,AI/ML,22,85
+314,AI/ML,3,75
+475,Cloud Computing,11,66
+388,Cloud Computing,13,82
+19,Cloud Computing,15,73
+308,Data Science,25,93
+427,Cloud Computing,14,87
+110,Blockchain,12,79
+13,Data Science,12,54
+74,Web Dev,3,40
+278,Blockchain,23,100
+276,Cloud Computing,9,76
+458,Cloud Computing,19,96
+51,AI/ML,2,51
+43,Blockchain,17,92
+52,AI/ML,8,66
+54,IoT,22,95
+197,Mobile App,10,76
+487,Mobile App,7,73
+235,Cloud Computing,23,84
+434,Data Science,14,85
+427,Cloud Computing,22,92
+112,Mobile App,22,83
+198,AI/ML,0,58
+302,AI/ML,4,87
+292,IoT,25,100
+474,Cloud Computing,1,65
+151,Cloud Computing,24,81
+262,IoT,25,100
+489,AI/ML,9,97
+202,Blockchain,4,71
+346,AI/ML,12,96
+34,Mobile App,13,70
+116,Other,12,56
+458,Web Dev,19,97
+87,Web Dev,6,57
+454,Other,24,87
+152,Mobile App,4,47
+468,IoT,8,96
+110,Cloud Computing,18,70
+332,Cloud Computing,19,83
+380,Cybersecurity,5,65
+471,AI/ML,15,88
+475,Cloud Computing,21,86
+28,Mobile App,7,49
+18,AI/ML,4,59
+73,Data Science,11,65
+305,Mobile App,5,62
+391,Cloud Computing,12,88
+139,Data Science,7,58
+306,Mobile App,11,85
+258,Cloud Computing,13,73
+109,Blockchain,11,77
+174,Data Science,24,81
+275,Web Dev,7,69
+413,Blockchain,1,82
+174,Cloud Computing,25,81
+262,Blockchain,24,100
+276,Cybersecurity,24,87
+187,IoT,24,95
+491,Mobile App,7,65
+400,Web Dev,21,93
+105,Cloud Computing,1,40
+310,Web Dev,17,84
+392,Data Science,1,71
+63,Blockchain,14,88
+301,IoT,14,93
+497,Other,18,94
+287,Blockchain,7,89
+444,Cloud Computing,3,65
+34,Blockchain,24,100
+45,Blockchain,11,83
+25,AI/ML,21,90
+484,Web Dev,23,91
+146,AI/ML,6,80
+96,Data Science,8,56
+278,Web Dev,23,94
+159,IoT,16,95
+363,IoT,14,97
+476,AI/ML,8,82
+137,Data Science,11,59
+279,Data Science,23,91
+256,IoT,20,100
+324,Other,7,75
+24,Other,20,64
+368,Other,14,71
+399,Blockchain,12,88
+53,IoT,4,68
+117,Mobile App,22,73
+480,Blockchain,5,89
+448,AI/ML,12,87
+216,Other,10,75
+409,Data Science,18,97
+158,Blockchain,2,69
+469,Cybersecurity,20,83
+446,Data Science,13,81
+100,IoT,14,81
+353,Cybersecurity,4,60
+179,Data Science,24,89
+392,Blockchain,19,96
+155,Data Science,15,79
+75,IoT,19,93
+430,Web Dev,0,65
+433,Mobile App,18,82
+233,Blockchain,12,80
+402,Cloud Computing,3,69
+154,AI/ML,5,70
+499,Mobile App,5,67
+188,AI/ML,20,100
+235,Web Dev,17,75
+284,Cybersecurity,1,53
+371,IoT,15,100
+370,Data Science,24,93
+138,IoT,22,92
+131,Data Science,17,67
+13,Cybersecurity,7,59
+71,Mobile App,7,64
+54,IoT,25,97
+333,Cybersecurity,8,65
+176,Cloud Computing,3,47
+484,Web Dev,3,70
+366,Data Science,4,68
+359,Cybersecurity,13,84
+239,Web Dev,15,78
+282,Blockchain,18,100
+280,Cybersecurity,6,62
+305,Cybersecurity,7,73
+103,Mobile App,12,67
+71,Data Science,12,60
+94,Other,0,38
+63,Mobile App,3,53
+352,IoT,6,74
+299,IoT,23,100
+478,Blockchain,0,68
+232,AI/ML,16,100
+314,Cloud Computing,3,69
+376,IoT,10,80
+345,Cloud Computing,16,92
+284,Blockchain,20,100
+378,Data Science,4,76
+362,Other,23,100
+67,Data Science,13,70
+448,Cybersecurity,1,52
+272,Mobile App,4,72
+137,Web Dev,25,78
+378,Other,20,94
+248,Mobile App,15,70
+330,Mobile App,5,73
+12,Blockchain,3,53
+424,AI/ML,7,84
+202,Other,2,51
+461,Mobile App,9,69
+212,Data Science,9,66
+326,IoT,5,88
+332,IoT,13,96
+458,Mobile App,7,73
+167,Web Dev,10,75
+127,Mobile App,25,89
+54,Cybersecurity,17,66
+181,Cloud Computing,18,82
+410,Web Dev,10,66
+30,Blockchain,17,85
+191,Mobile App,1,50
+491,Cybersecurity,8,73
+403,Mobile App,2,69
+406,Cybersecurity,1,70
+274,Other,23,96
+443,IoT,15,98
+220,Mobile App,0,48
+152,Cybersecurity,2,59
+22,Cloud Computing,22,69
+83,Cloud Computing,15,76
+435,Other,23,93
+158,Mobile App,12,61
+38,Data Science,12,60
+436,Web Dev,7,77
+207,Web Dev,19,74
+32,Web Dev,1,52
+393,IoT,22,100
+178,Cloud Computing,9,68
+175,Other,21,86
+372,Cloud Computing,20,81
+245,Data Science,2,59
+120,Cloud Computing,14,59
+425,Web Dev,3,58
+236,AI/ML,24,100
+350,IoT,5,90
+372,Mobile App,12,79
+219,Other,7,72
+227,Web Dev,15,84
+185,Cloud Computing,8,60
+464,Cloud Computing,24,100
+484,IoT,4,85
+458,Blockchain,19,100
+262,Data Science,0,60
+399,IoT,19,100
+388,Data Science,11,74
+217,Data Science,1,51
+393,Cloud Computing,18,97
+273,Cybersecurity,25,88
+267,Data Science,9,71
+342,Cybersecurity,4,76
+19,Cloud Computing,22,69
+356,Mobile App,15,86
+475,Mobile App,9,70
+145,Mobile App,7,58
+284,Web Dev,3,72
+416,Cybersecurity,0,50
+424,Other,12,88
+475,Other,20,97
+488,Cloud Computing,5,61
+139,Data Science,8,63
+232,Blockchain,20,100
+361,Cloud Computing,17,78
+433,Cloud Computing,13,75
+135,Data Science,25,88
+349,Data Science,9,83
+346,Data Science,19,81
+101,Cybersecurity,10,62
+260,Web Dev,1,61
+47,IoT,1,53
+463,IoT,11,82
+122,Cybersecurity,13,77
+166,Web Dev,8,60
+203,Blockchain,1,79
+134,Blockchain,7,75
+389,Web Dev,7,79
+296,Blockchain,1,80
+180,IoT,23,98
+46,Mobile App,11,62
+492,AI/ML,16,100
+66,Blockchain,20,93
+365,Mobile App,7,72
+405,Web Dev,25,100
+305,IoT,15,99
+350,Web Dev,18,77
+215,IoT,0,67
+267,Cybersecurity,19,86
+374,Cloud Computing,9,65
+479,Web Dev,8,75
+465,IoT,9,85
+275,Blockchain,9,89
+457,IoT,23,100
+397,Cloud Computing,10,70
+161,Cybersecurity,12,66
+207,Blockchain,3,73
+241,Other,18,88
+268,AI/ML,13,98
+452,AI/ML,11,100
+45,Cloud Computing,14,59
+409,IoT,7,76
+437,AI/ML,0,69
+139,Cybersecurity,6,50
+344,Blockchain,14,94
+460,AI/ML,16,91
+356,AI/ML,18,100
+137,Other,20,73
+141,AI/ML,1,57
+457,Data Science,4,59
+234,IoT,1,81
+202,AI/ML,7,75
+90,Cloud Computing,4,48
+175,AI/ML,12,76
+243,Data Science,25,93
+121,Cybersecurity,23,86
+276,Web Dev,21,90
+85,Cloud Computing,20,78
+64,Cloud Computing,9,49
+402,Mobile App,4,61
+309,Other,22,100
+401,Mobile App,19,87
+206,Web Dev,7,61
+417,Blockchain,3,73
+251,Mobile App,0,49
+112,Blockchain,25,100
+428,Cybersecurity,8,62
+416,Data Science,23,100
+384,IoT,14,89
+268,Data Science,18,85
+442,AI/ML,19,94
+338,Other,12,76
+267,IoT,12,95
+290,Web Dev,1,54
+96,Cloud Computing,13,60
+336,IoT,15,95
+77,Other,7,50
+79,AI/ML,20,92
+334,Web Dev,14,87
+267,Cloud Computing,20,95
+447,Blockchain,1,77
+298,Other,0,49
+302,IoT,23,100
+224,AI/ML,10,77
+354,Blockchain,20,100
+455,Cybersecurity,7,63
+331,Cloud Computing,16,80
+201,Blockchain,21,91
+173,Cloud Computing,21,90
+464,Blockchain,3,79
+116,AI/ML,5,70
+133,Cybersecurity,0,39
+454,Cybersecurity,9,75
+290,IoT,11,99
+10,Mobile App,5,37
+469,Other,21,91
+280,Cybersecurity,18,79
+227,Web Dev,2,52
+426,Mobile App,18,82
+340,Cybersecurity,15,82
+428,Other,24,100
+422,IoT,2,75
+458,Data Science,14,77
+350,Cybersecurity,11,66
+30,Data Science,24,88
+92,AI/ML,5,77
+427,Data Science,0,54
+478,Cloud Computing,8,68
+301,IoT,4,71
+368,Other,25,100
+136,IoT,0,73
+421,Cloud Computing,6,72
+452,IoT,13,95
+493,Web Dev,23,97
+378,Cloud Computing,10,78
+85,Data Science,22,77
+323,Cloud Computing,18,82
+178,IoT,14,83
+289,Web Dev,16,83
+352,Blockchain,9,91
+122,Web Dev,13,60
+305,Other,19,83
+146,Cybersecurity,20,71
+339,IoT,2,73
+97,Data Science,4,43
+205,AI/ML,7,79
+394,AI/ML,17,100
+64,AI/ML,15,81
+421,AI/ML,5,91
+33,Data Science,1,39
+410,Data Science,16,93
+66,Mobile App,7,48
+206,Web Dev,16,81
+359,Mobile App,21,89
+414,Blockchain,11,94
+383,IoT,7,80
+396,Other,14,89
+118,Mobile App,14,61
+390,Data Science,10,68
+422,AI/ML,14,99
+360,Blockchain,24,100
+97,Cloud Computing,13,61
+125,AI/ML,25,99
+147,AI/ML,4,63
+46,AI/ML,5,67
+357,Data Science,9,75
+127,Cloud Computing,8,57
+90,Data Science,8,66
+156,Mobile App,6,66
+127,Blockchain,16,81
+155,Cybersecurity,2,48
+191,Cybersecurity,4,55
+188,Cloud Computing,18,82
+294,Data Science,19,84
+386,Web Dev,21,82
+247,Web Dev,13,84
+351,Cybersecurity,13,74
+123,Other,10,63
+231,Blockchain,18,97
+363,Data Science,21,92
+500,AI/ML,10,87
+313,Web Dev,6,76
+178,Mobile App,1,56
+109,Cybersecurity,22,87
+137,Blockchain,14,87
+352,Web Dev,17,94
+13,Web Dev,18,64
+159,AI/ML,23,91
+484,Data Science,3,63
+295,Cybersecurity,11,72
+499,Cybersecurity,2,58
+333,Blockchain,20,100
+117,Cloud Computing,25,93
+123,Web Dev,19,78
+34,AI/ML,10,71
+34,AI/ML,14,87
+99,Web Dev,22,87
+396,AI/ML,9,78
+114,Web Dev,18,82
+113,Cloud Computing,11,58
+296,Blockchain,9,87
+75,AI/ML,13,77
+334,Mobile App,10,85
+497,IoT,22,100
+20,IoT,10,62
+463,AI/ML,11,93
+378,Data Science,22,97
+203,AI/ML,0,61
+59,Other,2,38
+441,Blockchain,7,75
+382,Web Dev,15,86
+223,Web Dev,10,75
+126,IoT,9,76
+76,Data Science,2,50
+54,Cybersecurity,11,64
+20,Blockchain,19,81
+303,Blockchain,20,100
+432,Web Dev,22,92
+474,Blockchain,16,100
+232,Web Dev,12,83
+173,Mobile App,23,79
+382,IoT,7,91
+134,Blockchain,19,97
+191,Data Science,24,81
+154,AI/ML,24,100
+168,Cloud Computing,7,62
+89,Other,21,73
+81,IoT,21,91
+471,Mobile App,10,74
+48,Data Science,23,68
+285,Data Science,16,77
+480,Blockchain,16,100
+426,Cloud Computing,24,98
+98,Cloud Computing,11,72
+10,Web Dev,4,44
+183,Mobile App,23,79
+498,Other,11,77
+96,IoT,8,82
+300,Data Science,11,78
+197,Web Dev,14,65
+16,Mobile App,1,34
+246,Other,18,81
+15,IoT,22,89
+123,IoT,5,60
+77,Blockchain,8,66
+76,Cloud Computing,12,57
+50,IoT,20,94
+40,Cybersecurity,10,56
+404,IoT,22,98
+165,Cybersecurity,15,83
+158,Blockchain,6,71
+213,Cloud Computing,15,73
+371,Cloud Computing,10,76
+323,Cybersecurity,5,57
+421,IoT,13,98
+401,Data Science,12,79
+246,Cybersecurity,12,84
+256,Cybersecurity,2,63
+192,Blockchain,22,93
+180,Other,11,70
+49,Data Science,25,82
+283,Cybersecurity,2,54
+217,Data Science,19,76
+496,Blockchain,2,85
+129,Cloud Computing,23,83
+169,IoT,1,77
+216,Web Dev,12,71
+425,Blockchain,6,74
+132,Web Dev,1,53
+289,Other,21,92
+208,Mobile App,10,59
+343,Blockchain,7,85
+481,Mobile App,12,85
+448,Other,21,92
+136,Web Dev,19,85
+388,IoT,2,83
+280,Cloud Computing,8,69
+238,IoT,7,90
+244,Cloud Computing,18,83
+94,Mobile App,0,55
+290,Cloud Computing,0,60
+489,Data Science,22,88
+217,Web Dev,17,79
+245,Other,21,82
+35,Cloud Computing,4,54
+54,AI/ML,18,83
+497,Cybersecurity,6,76
+414,Other,21,83
+416,Cybersecurity,4,75
+56,Web Dev,6,49
+188,Data Science,14,70
+64,AI/ML,0,57
+161,IoT,15,77
+71,Cloud Computing,4,59
+265,IoT,14,89
+26,Other,21,79
+151,Web Dev,14,78
+429,IoT,0,76
+109,IoT,19,89
+247,Mobile App,19,80
+481,Cloud Computing,9,74
+412,Cybersecurity,13,84
+70,AI/ML,9,80
+450,IoT,23,100
+411,Data Science,2,57
+10,Cybersecurity,7,51
+20,AI/ML,6,55
+162,Data Science,3,53
+454,Mobile App,3,54
+291,Cybersecurity,2,71
+38,IoT,5,63
+324,AI/ML,9,89
+127,Cybersecurity,23,90
+426,Blockchain,19,100
+91,Cybersecurity,5,45
+64,Cybersecurity,17,77
+341,Blockchain,13,89
+15,Web Dev,5,53
+330,AI/ML,11,88
+442,Cloud Computing,2,53
+355,IoT,25,100
+238,Blockchain,12,83
+156,Data Science,3,54
+15,Other,11,55
+106,Web Dev,7,51
+130,Mobile App,3,52
+254,Mobile App,19,78
+199,IoT,22,91
+21,Web Dev,11,64
+224,AI/ML,21,100
+296,Mobile App,9,63
+413,Blockchain,25,100
+28,Mobile App,16,70
+144,Data Science,9,53
+368,Other,12,83
+137,IoT,1,72
+171,Web Dev,25,91
+150,Data Science,25,83
+109,Other,4,52
+220,Other,2,66
+323,Blockchain,21,100
+217,Other,7,72
+282,AI/ML,5,90
+466,Cloud Computing,19,87
+378,IoT,15,96
+338,Cybersecurity,13,72
+79,Data Science,7,56
+43,Mobile App,12,64
+306,Blockchain,10,87
+245,Cloud Computing,14,77
+471,IoT,21,97
+202,AI/ML,25,95
+159,Web Dev,11,66
+150,Data Science,1,58
+12,Web Dev,24,86
+240,Blockchain,13,91
+69,Data Science,14,70
+255,IoT,14,83
+175,Blockchain,18,100
+35,AI/ML,9,78
+500,Other,13,79
+424,Cybersecurity,24,86
+339,Cloud Computing,3,54
+145,Blockchain,25,95
+109,Web Dev,19,65
+215,AI/ML,20,94
+126,Mobile App,0,43
+23,Blockchain,16,89
+156,AI/ML,6,74
+214,Data Science,24,92
+329,Cybersecurity,8,81
+347,AI/ML,13,100
+474,Web Dev,14,79
+294,IoT,19,100
+190,Other,7,72
+94,Blockchain,2,62
+499,Cybersecurity,2,72
+397,Blockchain,3,81
+90,Blockchain,23,87
+151,Blockchain,3,73
+66,Cloud Computing,17,73
+491,Mobile App,0,62
+338,Data Science,4,71
+469,Other,6,71
+315,Cybersecurity,17,92
+212,Web Dev,3,55
+409,Mobile App,18,88
+162,Cybersecurity,11,56
+273,Cybersecurity,8,62
+247,Cloud Computing,0,55
+288,Cybersecurity,18,89
+98,Other,0,41
+266,Mobile App,8,59
+55,Cybersecurity,1,46
+491,AI/ML,12,91
+412,Blockchain,14,89
+91,Data Science,19,73
+41,Mobile App,19,70
+377,Data Science,21,81
+173,AI/ML,0,68
+22,Cloud Computing,7,59
+281,AI/ML,12,93
+215,Cloud Computing,9,59
+122,IoT,20,91
+276,IoT,20,100
+349,Web Dev,23,90
+455,Other,16,82
+165,Data Science,11,64
+381,Cybersecurity,25,95
+202,Other,0,62
+300,AI/ML,17,100
+299,Mobile App,4,64
+446,AI/ML,2,83
+292,Other,10,68
+294,Data Science,2,62
+76,Cloud Computing,18,63
+91,AI/ML,15,86
+383,IoT,20,100
+191,Cloud Computing,0,56
+288,Web Dev,24,85
+409,AI/ML,11,95
+454,Other,7,76
+350,IoT,10,80
+350,Mobile App,11,73
+118,AI/ML,16,88
+431,Web Dev,9,64
+470,Mobile App,20,96
+268,IoT,6,87
+134,Other,18,71
+84,AI/ML,8,82
+350,Data Science,6,66
+309,Data Science,7,73
+322,Other,12,78
+130,Cybersecurity,23,83
+427,Other,9,83
+214,Cybersecurity,25,88
+436,Mobile App,25,100
+333,Other,24,87
+490,Web Dev,18,83
+427,IoT,17,95
+490,Cybersecurity,18,77
+353,AI/ML,5,90
+158,Data Science,12,69
+152,IoT,9,76
+241,IoT,17,100
+65,IoT,6,77
+150,Cloud Computing,14,68
+240,Cybersecurity,17,85
+405,Other,12,85
+49,Cloud Computing,0,38
+128,Data Science,21,71
+366,Blockchain,22,100
+97,Cybersecurity,16,72
+294,Mobile App,15,81
+12,Data Science,3,51
+390,IoT,20,96
+120,Mobile App,13,71
+243,Web Dev,7,69
+281,Mobile App,17,81
+118,Data Science,8,52
+443,Blockchain,3,75
+150,AI/ML,3,63
+360,Web Dev,9,76
+453,Cloud Computing,1,71
+123,Web Dev,0,54
+45,Cybersecurity,4,56
+408,AI/ML,10,98
+126,Cybersecurity,9,67
+155,Web Dev,3,62
+258,Mobile App,7,66
+336,Blockchain,10,85
+387,Data Science,2,59
+468,Cybersecurity,7,68
+212,AI/ML,11,75
+420,Mobile App,14,79
+282,Web Dev,19,79
+189,Web Dev,25,83
+211,Blockchain,0,77
+408,IoT,13,89
+246,Cloud Computing,11,71
+441,Cloud Computing,23,91
+318,Blockchain,13,90
+490,Other,22,94
+304,Blockchain,6,84
+374,AI/ML,15,91
+274,Blockchain,16,100
+283,Other,9,78
+398,Other,25,96
+17,Other,7,60
+351,Cybersecurity,25,100
+428,Cybersecurity,5,65
+202,Cloud Computing,19,77
+456,Cybersecurity,7,71
+153,Cybersecurity,4,53
+318,Mobile App,10,78
+426,Cloud Computing,23,100
+194,Mobile App,3,66
+448,Cybersecurity,22,86
+187,Other,17,85
+111,Other,22,71
+422,Blockchain,10,85
+484,Blockchain,15,93
+156,Other,21,89
+249,IoT,20,92
+372,Cybersecurity,23,100
+84,Cybersecurity,23,82
+420,Data Science,11,66
+149,Data Science,4,45
+151,Cybersecurity,13,71
+420,Cloud Computing,24,100
+367,Other,21,92
+309,IoT,16,94
+373,Mobile App,24,99
+192,Data Science,23,90
+415,Cybersecurity,15,86
+399,Mobile App,0,50
+293,Cybersecurity,24,96
+387,Web Dev,15,86
+363,AI/ML,13,91
+397,Data Science,7,70
+497,Cloud Computing,14,72
+328,Other,17,79
+40,Mobile App,25,71
+375,Data Science,22,90
+76,Cloud Computing,25,90
+388,Mobile App,4,59
+195,Cloud Computing,10,65
+254,Cloud Computing,25,96
+221,Blockchain,10,78
+40,Mobile App,2,45
+392,AI/ML,20,100
+454,Other,9,67
+241,Cloud Computing,17,91
+404,Data Science,0,64
+286,Data Science,1,58
+80,Other,3,42
+451,Data Science,9,78
+186,Mobile App,22,81
+36,IoT,4,63
+64,Mobile App,20,84
+66,Cybersecurity,2,47
+201,Data Science,7,66
+158,IoT,21,99
+237,Data Science,1,56
+289,Other,23,85
+161,Cybersecurity,25,82
+85,Data Science,14,68
+130,Cloud Computing,24,90
+453,Data Science,0,56
+48,Web Dev,23,70
+291,Cloud Computing,20,81
+211,Mobile App,22,97
+272,IoT,4,78
+445,Web Dev,4,57
+318,Web Dev,17,78
+435,Web Dev,15,81
+15,AI/ML,3,51
+281,Data Science,3,60
+104,Cloud Computing,0,54
+54,Blockchain,15,74
+187,IoT,23,92
+162,IoT,21,95
+215,Other,3,64
+24,AI/ML,6,68
+99,Mobile App,16,73
+436,Cloud Computing,24,96
+75,Blockchain,0,64
+384,Web Dev,21,82
+81,Cybersecurity,22,76
+278,Cloud Computing,25,89
+166,Cybersecurity,21,81
+293,Other,19,88
+185,Other,12,62
+312,Cybersecurity,8,72
+460,Data Science,0,70
+177,Other,21,74
+340,AI/ML,8,86
+278,IoT,8,82
+272,Other,3,65
+96,Blockchain,18,81
+147,Cloud Computing,21,82
+383,Cloud Computing,6,73
+113,Other,17,81
+452,Other,19,80
+68,Cybersecurity,5,47
+271,Data Science,23,88
+59,Cloud Computing,1,49
+342,AI/ML,24,100
+122,Cybersecurity,2,46
+177,IoT,8,87
+143,Cloud Computing,22,89
+252,IoT,19,97
+489,IoT,7,79
+231,Cloud Computing,21,85
+466,Other,11,68
+175,Cybersecurity,24,87
+21,Mobile App,1,50
+230,AI/ML,4,77
+349,Data Science,20,97
+169,Cloud Computing,9,56
+230,Cloud Computing,25,90
+252,Cloud Computing,4,52
+493,Cybersecurity,25,100
+45,Other,4,39
+57,Cybersecurity,13,64
+305,Mobile App,0,59
+131,AI/ML,10,77
+149,Cloud Computing,4,50
+88,Cybersecurity,19,81
+164,IoT,16,88
+145,Cloud Computing,18,84
+391,Other,24,89
+87,Cybersecurity,11,67
+400,AI/ML,6,86
+462,AI/ML,25,100
+422,IoT,7,92
+50,Web Dev,25,75
+151,AI/ML,0,61
+280,Web Dev,14,83
+406,Web Dev,19,91
+59,Mobile App,5,59
+479,AI/ML,10,94
+89,AI/ML,9,71
+390,Mobile App,9,82
+166,Web Dev,21,90
+297,Blockchain,7,78
+469,Data Science,10,76
+210,Other,22,96
+192,Data Science,18,73
+189,Cybersecurity,16,85
+109,Blockchain,11,71
+38,Other,7,43
+400,Web Dev,9,72
+410,Data Science,13,72
+253,Data Science,7,56
+118,Cloud Computing,14,61
+107,Data Science,22,84
+244,Cybersecurity,1,48
+312,IoT,16,98
+431,IoT,5,74
+22,Cloud Computing,5,45
+429,Web Dev,15,84
+478,Web Dev,10,84
+227,Cloud Computing,1,51
+398,Blockchain,15,91
+454,Web Dev,12,79
+205,Blockchain,24,100
+28,AI/ML,5,63
+475,IoT,20,100
+68,Cybersecurity,23,78
+77,IoT,10,69
+260,Cybersecurity,17,75
+359,Data Science,3,71
+288,Web Dev,3,53
+185,Mobile App,13,77
+195,Mobile App,6,52
+387,AI/ML,17,93
+185,Mobile App,25,96
+75,Blockchain,16,92
+136,Mobile App,9,57
+102,Mobile App,2,56
+248,Data Science,11,79
+87,Other,10,57
+25,AI/ML,4,66
+150,Cybersecurity,19,84
+496,Mobile App,22,89
+433,IoT,19,98
+227,AI/ML,16,90
+158,Blockchain,16,94
+287,Other,3,66
+323,IoT,13,90
+68,Web Dev,4,56
+212,Data Science,13,65
+491,Data Science,9,80
+217,AI/ML,1,77
+339,Cybersecurity,13,84
+208,Cybersecurity,23,89
+74,Cloud Computing,18,68
+438,Blockchain,6,79
+293,Other,24,92
+185,Mobile App,1,46
+329,Cybersecurity,12,79
+84,Data Science,2,41
+178,AI/ML,20,88
+455,Mobile App,9,63
+60,Other,0,38
+408,Cloud Computing,22,89
+24,Data Science,12,68
+225,Cybersecurity,13,67
+258,Cloud Computing,16,88
+66,Mobile App,0,41
+88,Cybersecurity,12,68
+176,Data Science,1,42
+316,Mobile App,7,71
+298,Other,7,72
+345,Cloud Computing,10,65
+253,Cybersecurity,1,47
+39,Blockchain,11,71
+402,Data Science,13,79
+369,Blockchain,21,100
+133,IoT,10,86
+435,Cybersecurity,24,95
+31,Mobile App,19,75
+314,Other,9,76
+305,AI/ML,24,100
+351,IoT,1,86
+428,AI/ML,16,94
+310,Cloud Computing,5,67
+288,Other,22,90
+355,Blockchain,17,99
+219,Cybersecurity,4,70
+216,IoT,13,90
+455,Web Dev,2,57
+217,Blockchain,15,91
+382,Web Dev,0,53
+127,Other,9,68
+435,Blockchain,7,85
+441,AI/ML,14,90
+345,Web Dev,4,70
+237,Mobile App,2,56
+92,Web Dev,25,79
+424,Data Science,21,99
+335,IoT,6,79
+272,Cloud Computing,9,81
+429,Web Dev,10,79
+459,Mobile App,9,67
+22,Cloud Computing,25,72
+240,Cloud Computing,19,76
+380,Cloud Computing,11,78
+366,Cloud Computing,14,82
+273,Mobile App,0,63
+195,IoT,25,100
+86,Cybersecurity,5,53
+133,Other,13,67
+428,Cybersecurity,12,78
+164,Other,19,81
+74,Cloud Computing,18,67
+251,Other,8,63
+425,Data Science,4,67
+249,Data Science,0,63
+326,Data Science,1,54
+28,IoT,0,60
+476,Web Dev,18,78
+318,Data Science,4,65
+304,IoT,9,78
+488,Cybersecurity,21,88
+291,IoT,18,100
+179,AI/ML,2,66
+206,Cybersecurity,12,64
+234,Other,18,72
+77,Other,20,79
+216,IoT,4,73
+398,AI/ML,22,100
+112,Other,8,50
+164,Cybersecurity,25,92
+23,IoT,11,67
+111,Blockchain,23,92
+254,AI/ML,3,72
+438,Cloud Computing,18,93
+497,Blockchain,16,100
+483,Mobile App,16,84
+490,Cybersecurity,11,71
+179,Web Dev,13,70
+241,Mobile App,8,61
+65,Mobile App,13,57
+485,Data Science,24,89
+34,Web Dev,20,70
+355,Web Dev,17,81
+238,IoT,5,85
+155,AI/ML,23,100
+210,Cloud Computing,18,75
+215,Data Science,16,79
+336,Cybersecurity,20,89
+133,Other,7,48
+223,Mobile App,3,50
+318,IoT,0,65
+108,Mobile App,4,45
+319,Mobile App,7,63
+197,Data Science,4,56
+482,Cybersecurity,16,89
+244,Cybersecurity,12,75
+20,Blockchain,18,75
+294,Data Science,15,73
+193,IoT,3,80
+387,Web Dev,14,72
+219,IoT,20,100
+452,Other,18,77
+350,IoT,1,67
+319,IoT,11,86
+461,Data Science,7,78
+286,Other,9,76
+176,Mobile App,4,49
+310,Blockchain,13,91
+429,AI/ML,6,86
+229,AI/ML,1,76
+449,Blockchain,13,96
+322,Blockchain,2,78
+253,Web Dev,20,93
+204,Data Science,12,69
+358,Data Science,20,87
+248,Cloud Computing,3,65
+26,IoT,8,74
+327,AI/ML,16,91
+326,Cloud Computing,18,77
+492,Blockchain,5,83
+144,Other,15,76
+353,Data Science,6,67
+293,AI/ML,2,72
+355,IoT,20,99
+434,Mobile App,24,99
+34,Blockchain,3,58
+214,IoT,8,77
+227,Other,5,68
+256,Cloud Computing,2,69
+51,Cloud Computing,7,61
+273,Cybersecurity,5,56
+386,Cloud Computing,8,67
+370,Blockchain,10,85
+145,Web Dev,23,92
+278,Mobile App,5,58
+67,Blockchain,10,66
+179,AI/ML,18,95
+336,AI/ML,20,100
+90,Data Science,22,87
+78,Mobile App,2,49
+310,AI/ML,3,88
+497,Data Science,1,55
+350,AI/ML,19,100
+129,Blockchain,2,72
+79,Blockchain,1,56
+416,Data Science,3,55
+490,Mobile App,0,64
+348,Mobile App,15,72
+55,Other,4,59
+272,Other,17,74
+110,Web Dev,6,54
+61,AI/ML,14,84
+334,IoT,10,93
+186,Data Science,23,85
+23,Data Science,14,66
+202,Web Dev,12,77
+205,Blockchain,19,100
+67,Cloud Computing,24,87
+258,Cloud Computing,0,52
+394,Cybersecurity,23,98
+418,Blockchain,6,78
+362,Web Dev,20,97
+427,Cybersecurity,0,63
+152,Other,3,61
+21,Web Dev,1,50
+66,Web Dev,9,57
+237,Blockchain,14,98
+429,Cybersecurity,7,69
+235,Mobile App,22,92
+144,Cybersecurity,1,51
+89,Data Science,14,59
+194,Mobile App,19,71
+305,IoT,8,86
+23,Cybersecurity,4,38
+330,Data Science,5,64
+407,Web Dev,2,66
+203,Other,2,59
+199,Cybersecurity,4,55
+370,AI/ML,1,77
+485,Cybersecurity,6,76
+422,Cybersecurity,6,61
+496,Mobile App,1,51
+182,IoT,9,80
+55,IoT,14,81
+43,AI/ML,3,58
+483,Data Science,14,89
+378,Mobile App,15,77
+370,Cybersecurity,0,52
+427,IoT,10,80
+369,Web Dev,4,74
+190,Mobile App,15,65
+383,Web Dev,22,100
+493,IoT,20,96
+39,Cybersecurity,17,77
+91,Blockchain,5,60
+285,Cloud Computing,4,62
+171,Blockchain,16,100
+377,Blockchain,12,89
+187,IoT,16,95
+43,IoT,4,72
+360,Cloud Computing,6,65
+290,Cybersecurity,23,97
+466,Cybersecurity,9,68
+137,Cybersecurity,9,71
+110,Mobile App,21,87
+196,Blockchain,9,74
+346,Cybersecurity,10,65
+313,Blockchain,17,100
+461,Web Dev,14,83
+288,IoT,10,89
+35,IoT,17,72
+166,Data Science,11,70
+149,IoT,10,76
+359,Blockchain,25,100
+413,Other,23,97
+114,Blockchain,22,89
+96,Other,14,75
+260,Other,22,83
+103,IoT,13,73
+138,Mobile App,24,82
+54,Cloud Computing,9,50
+244,Cybersecurity,19,86
+96,Other,7,48
+269,AI/ML,13,100
+161,Data Science,25,89
+403,Mobile App,4,70
+409,Web Dev,4,73
+37,Cloud Computing,11,55
+67,AI/ML,6,74
+344,Data Science,11,74
+38,Cybersecurity,14,71
+487,Blockchain,21,100
+440,AI/ML,4,78
+68,Other,7,46
+361,Blockchain,22,100
+73,Data Science,25,89
+233,IoT,19,92
+361,Mobile App,16,76
+338,Other,8,69
+202,Cybersecurity,13,79
+285,Web Dev,14,81
+106,AI/ML,24,92
+403,AI/ML,9,94
+470,IoT,6,79
+65,Blockchain,22,94
+134,Cloud Computing,21,74
+398,IoT,4,79
+345,IoT,17,100
+496,Mobile App,2,57
+406,IoT,3,87
+492,Other,4,57
+196,Web Dev,24,79
+299,Cybersecurity,18,95
+378,Blockchain,15,100
+488,Cybersecurity,23,94
+313,Other,25,100
+283,Web Dev,8,70
+72,Cloud Computing,19,67
+452,Cybersecurity,21,84
+227,Cloud Computing,15,71
+493,Cybersecurity,11,84
+109,Blockchain,24,96
+73,IoT,23,95
+363,Cybersecurity,7,63
+494,Cloud Computing,21,98
+20,Cybersecurity,24,79
+459,Cybersecurity,10,79
+15,AI/ML,19,79
+86,Cybersecurity,20,80
+212,Web Dev,23,87
+155,Cloud Computing,22,77
+149,IoT,0,70
+303,Cloud Computing,21,90
+462,Web Dev,6,78
+129,Web Dev,2,45
+339,Cloud Computing,11,69
+122,Web Dev,12,76
+282,Cloud Computing,23,100
+252,Web Dev,6,69
+36,Cybersecurity,17,63
+417,Blockchain,8,82
+358,Cybersecurity,5,72
+116,Other,19,72
+86,AI/ML,0,61
+123,Cybersecurity,15,71
+173,IoT,6,66
+301,Cybersecurity,11,77
+55,Cloud Computing,9,55
+200,AI/ML,9,91
+219,Cloud Computing,14,75
+15,Cloud Computing,15,69
+153,AI/ML,4,72
+164,AI/ML,19,92
+92,Other,12,65
+167,Data Science,9,71
+457,Cybersecurity,19,85
+433,AI/ML,0,71
+472,Web Dev,16,77
+179,Blockchain,16,93
+347,Cloud Computing,11,78
+403,Data Science,13,79
+37,Blockchain,8,69
+88,Mobile App,0,43
+474,Web Dev,20,98
+37,Data Science,8,54
+332,IoT,8,97
+380,IoT,4,91
+489,Mobile App,18,95
+62,AI/ML,18,81
+382,AI/ML,7,87
+292,Cloud Computing,21,96
+214,Cybersecurity,22,92
+499,Other,10,73
+85,Cybersecurity,18,81
+334,Mobile App,25,92
+467,Mobile App,16,89
+34,IoT,2,67
+77,IoT,13,79
+59,Cybersecurity,15,74
+318,AI/ML,3,80
+290,Other,0,55
+310,IoT,25,100
+31,Cybersecurity,3,40
+489,Web Dev,22,90
+295,Cloud Computing,17,91
+263,IoT,11,92
+66,Other,3,55
+432,Web Dev,21,91
+126,Data Science,10,68
+262,Blockchain,5,88
+123,Cybersecurity,19,68
+131,Cloud Computing,4,64
+196,AI/ML,0,67
+323,Blockchain,19,100
+494,Other,20,97
+39,Cloud Computing,22,76
+315,Other,12,78
+194,Blockchain,12,78
+17,Web Dev,9,48
+15,Cloud Computing,2,50
+38,AI/ML,15,87
+245,Blockchain,24,100
+347,Other,3,61
+74,IoT,13,87
+369,Cloud Computing,22,96
+332,IoT,18,92
+98,Other,1,43
+312,AI/ML,10,89
+333,Blockchain,11,85
+224,Cloud Computing,2,66
+317,AI/ML,21,100
+478,Cybersecurity,21,89
+166,Cloud Computing,25,79
+49,Cloud Computing,15,69
+173,Data Science,11,61
+153,Blockchain,3,76
+21,AI/ML,19,81
+52,Cloud Computing,6,46
+252,Data Science,7,61
+259,Data Science,16,86
+352,Mobile App,18,90
+79,Web Dev,4,52
+306,Blockchain,22,100
+135,Other,3,52
+66,Data Science,13,54
+382,Mobile App,2,63
+243,Blockchain,19,91
+28,Blockchain,5,64
+329,Cloud Computing,25,100
+336,Cloud Computing,23,90
+363,Web Dev,3,57
+36,Other,13,68
+130,Cybersecurity,18,69
+109,AI/ML,4,64
+22,Web Dev,2,41
+199,Other,20,92

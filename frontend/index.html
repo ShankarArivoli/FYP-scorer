@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FYP Innovation Scorer | Decision Tree AI</title>
+    <meta name="description"
+        content="Predict Final Year Project Innovation Scores using AI Decision Trees based on text ideas or whole project folders.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <nav>
+        <a href="#" id="navIdea" class="active" onclick="switchTab('ideaTab', event)">Idea Scorer</a>
+        <a href="#" id="navFolder" onclick="switchTab('folderTab', event)">Project Folder Scorer</a>
+    </nav>
+
+    <div class="container">
+        <h1>Innovation <span>Predictor</span></h1>
+        <p class="subtitle">Harness the power of Decision Trees to evaluate the potential of your Final Year Project.
+        </p>
+
+        <!-- Idea Tab -->
+        <div id="ideaTab" class="glass-card tab-content">
+            <h2>Pitch Your Idea</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">Enter your project abstract or idea below to get
+                an instant AI evaluation.</p>
+
+            <select id="ideaDomain">
+                <option value="AI/ML">AI / Machine Learning</option>
+                <option value="Web Dev">Web Development</option>
+                <option value="Mobile App">Mobile Application</option>
+                <option value="IoT">Internet of Things (IoT)</option>
+                <option value="Blockchain">Blockchain / Web3</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Cloud Computing">Cloud Computing</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <textarea id="ideaText" rows="6"
+                placeholder="E.g., An automated IoT-based smart irrigation system using predictive ML algorithms to conserve water..."></textarea>
+
+            <button class="btn" onclick="predictIdea()">Analyze Idea</button>
+            <div id="ideaLoader" class="loader"></div>
+
+            <div id="ideaResult" class="result-section">
+                <h3>Predicted Innovation Score</h3>
+                <div class="score-display" id="ideaScore">85</div>
+                <p>out of 100</p>
+
+                <button class="btn" id="btnSuggest" onclick="suggestImprovements()"
+                    style="margin-top: 20px; font-size: 1rem; padding: 10px 25px; background: transparent; border: 2px solid var(--accent-1); color: var(--accent-1);">💡
+                    Suggest Improvements</button>
+                <div id="suggestLoader" class="loader"
+                    style="width: 25px; height: 25px; border-width: 3px; display: none;"></div>
+
+                <div id="suggestionsArea"
+                    style="display: none; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 16px; margin-top: 20px; text-align: left; border: 1px solid var(--glass-border);">
+                    <h4 style="margin-top: 0; color: var(--accent-1);">Suggestions to Improve:</h4>
+                    <div id="suggestionText" style="line-height: 1.6; font-size: 0.95rem; color: var(--text-main);">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Folder Tab -->
+        <div id="folderTab" class="glass-card tab-content" style="display: none;">
+            <h2>Upload Project Codebase</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">Upload your entire project folder. Our ML model
+                analyzes the structure, technologies, and scale.</p>
+
+            <div class="file-upload-area" onclick="document.getElementById('folderInput').click()">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-1)" stroke-width="2"
+                    style="margin-bottom: 15px;">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <h3 style="margin:0;">Click to select a Folder</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 5px;">Must contain your source code
+                </p>
+            </div>
+            <!-- Directory upload input -->
+            <input type="file" id="folderInput" webkitdirectory directory multiple style="display: none;"
+                onchange="handleFolderSelect(event)">
+
+            <p id="folderSelectedMsg"
+                style="color: var(--accent-1); font-weight: 600; display: none; margin-bottom: 20px;"></p>
+
+            <button class="btn" id="folderAnalyzeBtn" onclick="predictFolder()" disabled
+                style="opacity: 0.5; cursor: not-allowed;">Analyze Project</button>
+            <div id="folderLoader" class="loader"></div>
+
+            <div id="folderResult" class="result-section">
+                <h3>Predicted Innovation Score</h3>
+                <div class="score-display" id="folderScore">92</div>
+                <p>out of 100</p>
+
+
+                <div class="metrics-card">
+                    <h4 style="margin-top: 0; color: var(--accent-2);">Analyzed Metrics:</h4>
+                    <p>Total Files: <span id="metricFiles">0</span></p>
+                    <p>Approx. Lines of Code: <span id="metricLoc">0</span></p>
+                    <p style="margin-bottom: 5px;">Technologies Detected: </p>
+                    <div id="metricTechs" class="tech-tags">None</div>
+                </div>
+
+                <button class="btn" id="btnFolderSuggest" onclick="suggestFolderImprovements()"
+                    style="margin-top: 20px; font-size: 1rem; padding: 10px 25px; background: transparent; border: 2px solid var(--accent-1); color: var(--accent-1);">💡
+                    Suggest Improvements</button>
+                <div id="folderSuggestLoader" class="loader"
+                    style="width: 25px; height: 25px; border-width: 3px; display: none;"></div>
+
+                <div id="folderSuggestionsArea"
+                    style="display: none; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 16px; margin-top: 20px; text-align: left; border: 1px solid var(--glass-border);">
+                    <h4 style="margin-top: 0; color: var(--accent-1);">Suggestions to Improve Codebase:</h4>
+                    <div id="folderSuggestionText" style="line-height: 1.6; font-size: 0.95rem; color: var(--text-main);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
